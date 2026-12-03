@@ -62,6 +62,14 @@ The faster Wan 3.0 tier: same inputs and output length, quicker turnaround. Usua
 
 Wan 3.0 regular prices equal Alibaba Cloud Model Studio's international list prices (read 2026-11-19). Google prices are from the Gemini API pricing page, standard tier (read 2026-11-09).
 
+### Builder and productivity (not API per-token pricing)
+
+After you test models, ship a hosted app from a prompt. This row is workspace software, not an API price table like the sections above.
+
+| Product | What you ship | Deal |
+|---|---|---|
+| [Taskade](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a working app you can host—a CRM, client portal, booking page, or invoice tracker. Taskade EVE is the agent in the workspace. | Code **CYBER**: 30% off the first invoice on a yearly plan for new subscribers through December 31, 2026. Type **CYBER** on the payment page at checkout. Yearly plans qualify; Max monthly qualifies. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. |
+
 ## Quick start
 
 1. Get an API key at https://poyo.ai?utm_source=github&utm_medium=readme&utm_campaign=black-friday-2026 and set it:
